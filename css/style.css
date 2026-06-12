@@ -4,6 +4,12 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
+.container{
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
 
 body {
     background-color: #0b0c10;
@@ -11,7 +17,6 @@ body {
     padding: 20px 80px;
 }
 
-/* Navigatsiya */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -45,7 +50,6 @@ body {
     font-weight: bold;
 }
 
-/* Asosiy Hero qismi */
 .hero-container {
     display: flex;
     justify-content: space-between;
@@ -65,7 +69,6 @@ body {
 
 .hero-text h1 span {
     color: #4ecdc4;
-    /* Yashil-ko'k rang */
 }
 
 .hero-text p {
@@ -90,7 +93,6 @@ body {
     color: #000000;
 }
 
-/* Rasm doirasi */
 .hero-image-container {
     display: flex;
     justify-content: center;
